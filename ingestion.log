@@ -48,3 +48,39 @@ FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\PC\\Desktop\
 2026-12-01 20:30:52,073 - INFO - categories: 5 records
 2026-12-01 20:30:52,073 - INFO - clickstream: 3000 records
 2026-12-01 20:30:52,074 - INFO - Data ingestion completed
+2026-12-01 23:22:02,688 - INFO - SQLite data loaded successfully
+2026-12-01 23:22:02,712 - INFO - CSV files loaded successfully
+2026-12-01 23:22:02,812 - INFO - JSON data loaded successfully
+2026-12-01 23:22:02,813 - INFO - customers: 200 records
+2026-12-01 23:22:02,813 - INFO - orders: 1010 records
+2026-12-01 23:22:02,813 - INFO - payments: 1000 records
+2026-12-01 23:22:02,813 - INFO - products: 100 records
+2026-12-01 23:22:02,813 - INFO - categories: 5 records
+2026-12-01 23:22:02,813 - INFO - clickstream: 3000 records
+2026-12-01 23:22:02,813 - INFO - Data ingestion completed
+2026-12-01 23:22:02,813 - INFO - Schema validation passed
+2026-12-01 23:22:02,814 - INFO - Missing values handled
+2026-12-01 23:22:02,815 - INFO - Removed 10 duplicate orders
+2026-12-01 23:22:02,817 - INFO - Data types standardized
+2026-12-01 23:22:02,818 - INFO - Inconsistent values cleaned
+2026-12-01 23:22:02,851 - INFO - Clickstream activity aggregated
+2026-12-01 23:22:02,854 - INFO - All datasets merged successfully
+2026-12-01 23:22:02,854 - INFO - Data quality validation passed
+2026-12-01 23:26:59,611 - INFO - SQLite data loaded successfully
+2026-12-01 23:26:59,613 - INFO - CSV files loaded successfully
+2026-12-01 23:26:59,620 - INFO - JSON data loaded successfully
+2026-12-01 23:26:59,620 - INFO - customers: 200 records
+2026-12-01 23:26:59,620 - INFO - orders: 1010 records
+2026-12-01 23:26:59,620 - INFO - payments: 1000 records
+2026-12-01 23:26:59,620 - INFO - products: 100 records
+2026-12-01 23:26:59,620 - INFO - categories: 5 records
+2026-12-01 23:26:59,620 - INFO - clickstream: 3000 records
+2026-12-01 23:26:59,620 - INFO - Data ingestion completed
+2026-12-01 23:26:59,621 - INFO - Schema validation passed
+2026-12-01 23:26:59,621 - INFO - Missing values handled
+2026-12-01 23:26:59,622 - INFO - Removed 10 duplicate orders
+2026-12-01 23:26:59,625 - INFO - Data types standardized
+2026-12-01 23:26:59,627 - INFO - Inconsistent values cleaned
+2026-12-01 23:26:59,661 - INFO - Clickstream activity aggregated
+2026-12-01 23:26:59,666 - INFO - All datasets merged successfully
+2026-12-01 23:26:59,667 - INFO - Data quality validation passed
