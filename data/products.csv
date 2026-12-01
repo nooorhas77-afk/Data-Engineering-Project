@@ -1,0 +1,101 @@
+product_id,product_name,category_id,price
+1,Lipstick - Classic,1,36.0
+2,Lipstick - Premium,1,122.82
+3,Lipstick - Deluxe,1,60.49
+4,Lipstick - Essential,1,165.34
+5,Foundation - Classic,1,158.24
+6,Foundation - Premium,1,35.98
+7,Foundation - Deluxe,1,61.89
+8,Foundation - Essential,1,128.69
+9,Mascara - Classic,1,58.21
+10,Mascara - Premium,1,45.51
+11,Mascara - Deluxe,1,170.0
+12,Mascara - Essential,1,113.51
+13,Blush - Classic,1,98.26
+14,Blush - Premium,1,146.62
+15,Blush - Deluxe,1,150.16
+16,Blush - Essential,1,54.51
+17,Concealer - Classic,1,40.02
+18,Concealer - Premium,1,91.81
+19,Concealer - Deluxe,1,90.65
+20,Concealer - Essential,1,97.39
+21,Cleanser - Classic,2,190.4
+22,Cleanser - Premium,2,178.14
+23,Cleanser - Deluxe,2,246.52
+24,Cleanser - Essential,2,51.65
+25,Moisturizer - Classic,2,118.58
+26,Moisturizer - Premium,2,104.65
+27,Moisturizer - Deluxe,2,219.57
+28,Moisturizer - Essential,2,84.7
+29,Sunscreen - Classic,2,71.85
+30,Sunscreen - Premium,2,128.69
+31,Sunscreen - Deluxe,2,122.81
+32,Sunscreen - Essential,2,91.28
+33,Face Serum - Classic,2,84.96
+34,Face Serum - Premium,2,233.12
+35,Face Serum - Deluxe,2,127.49
+36,Face Serum - Essential,2,219.5
+37,Toner - Classic,2,151.07
+38,Toner - Premium,2,41.13
+39,Toner - Deluxe,2,249.84
+40,Toner - Essential,2,213.93
+41,Vanilla Perfume - Classic,3,438.53
+42,Vanilla Perfume - Premium,3,422.76
+43,Vanilla Perfume - Deluxe,3,394.02
+44,Vanilla Perfume - Essential,3,141.54
+45,Rose Perfume - Classic,3,259.69
+46,Rose Perfume - Premium,3,159.09
+47,Rose Perfume - Deluxe,3,228.38
+48,Rose Perfume - Essential,3,101.7
+49,Oud Perfume - Classic,3,220.22
+50,Oud Perfume - Premium,3,444.56
+51,Oud Perfume - Deluxe,3,178.13
+52,Oud Perfume - Essential,3,370.11
+53,Musk Perfume - Classic,3,248.35
+54,Musk Perfume - Premium,3,236.51
+55,Musk Perfume - Deluxe,3,434.21
+56,Musk Perfume - Essential,3,448.31
+57,Amber Perfume - Classic,3,285.63
+58,Amber Perfume - Premium,3,345.81
+59,Amber Perfume - Deluxe,3,137.27
+60,Amber Perfume - Essential,3,189.78
+61,Shampoo - Classic,4,155.78
+62,Shampoo - Premium,4,103.19
+63,Shampoo - Deluxe,4,98.2
+64,Shampoo - Essential,4,125.98
+65,Conditioner - Classic,4,32.72
+66,Conditioner - Premium,4,103.86
+67,Conditioner - Deluxe,4,92.88
+68,Conditioner - Essential,4,140.12
+69,Hair Mask - Classic,4,46.25
+70,Hair Mask - Premium,4,154.71
+71,Hair Mask - Deluxe,4,35.82
+72,Hair Mask - Essential,4,50.09
+73,Hair Oil - Classic,4,105.33
+74,Hair Oil - Premium,4,116.15
+75,Hair Oil - Deluxe,4,56.75
+76,Hair Oil - Essential,4,41.18
+77,Hair Serum - Classic,4,145.19
+78,Hair Serum - Premium,4,58.24
+79,Hair Serum - Deluxe,4,105.26
+80,Hair Serum - Essential,4,108.62
+81,Body Lotion - Classic,5,61.92
+82,Body Lotion - Premium,5,78.37
+83,Body Lotion - Deluxe,5,72.28
+84,Body Lotion - Essential,5,113.47
+85,Body Scrub - Classic,5,40.43
+86,Body Scrub - Premium,5,91.62
+87,Body Scrub - Deluxe,5,43.87
+88,Body Scrub - Essential,5,59.58
+89,Shower Gel - Classic,5,87.17
+90,Shower Gel - Premium,5,50.0
+91,Shower Gel - Deluxe,5,51.62
+92,Shower Gel - Essential,5,95.19
+93,Hand Cream - Classic,5,27.25
+94,Hand Cream - Premium,5,65.83
+95,Hand Cream - Deluxe,5,119.85
+96,Hand Cream - Essential,5,119.61
+97,Body Mist - Classic,5,27.33
+98,Body Mist - Premium,5,41.32
+99,Body Mist - Deluxe,5,46.52
+100,Body Mist - Essential,5,113.33

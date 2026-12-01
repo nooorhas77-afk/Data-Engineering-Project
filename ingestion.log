@@ -1,0 +1,50 @@
+2026-12-01 20:14:10,095 - INFO - SQLite data loaded successfully
+2026-12-01 20:14:10,108 - INFO - CSV files loaded successfully
+2026-12-01 20:14:10,166 - INFO - JSON data loaded successfully
+2026-12-01 20:14:10,166 - INFO - customers: 200 records
+2026-12-01 20:14:10,167 - INFO - orders: 1010 records
+2026-12-01 20:14:10,167 - INFO - payments: 1000 records
+2026-12-01 20:14:10,167 - INFO - products: 100 records
+2026-12-01 20:14:10,167 - INFO - categories: 5 records
+2026-12-01 20:14:10,167 - INFO - clickstream: 3000 records
+2026-12-01 20:14:10,167 - INFO - Data ingestion completed
+2026-12-01 20:29:23,751 - INFO - SQLite data loaded successfully
+2026-12-01 20:29:23,751 - ERROR - Data ingestion failed
+Traceback (most recent call last):
+  File "C:\Users\PC\Desktop\data engineering\Data-Engineering-Project\ingestion.py", line 66, in ingest_data
+    products, categories = read_csv_files()
+                           ~~~~~~~~~~~~~~^^
+  File "C:\Users\PC\Desktop\data engineering\Data-Engineering-Project\ingestion.py", line 41, in read_csv_files
+    products = pd.read_csv(
+        DATA_DIR / "products.csv"
+    )
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python314\Lib\site-packages\pandas\io\parsers\readers.py", line 1876, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python314\Lib\site-packages\pandas\io\parsers\readers.py", line 425, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python314\Lib\site-packages\pandas\io\parsers\readers.py", line 2731, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python314\Lib\site-packages\pandas\io\parsers\readers.py", line 2998, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python314\Lib\site-packages\pandas\io\common.py", line 954, in get_handle
+    handle = open(handle, ioargs.mode)
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\PC\\Desktop\\data engineering\\Data-Engineering-Project\\data\\products.csv'
+2026-12-01 20:30:52,061 - INFO - SQLite data loaded successfully
+2026-12-01 20:30:52,063 - INFO - CSV files loaded successfully
+2026-12-01 20:30:52,073 - INFO - JSON data loaded successfully
+2026-12-01 20:30:52,073 - INFO - customers: 200 records
+2026-12-01 20:30:52,073 - INFO - orders: 1010 records
+2026-12-01 20:30:52,073 - INFO - payments: 1000 records
+2026-12-01 20:30:52,073 - INFO - products: 100 records
+2026-12-01 20:30:52,073 - INFO - categories: 5 records
+2026-12-01 20:30:52,073 - INFO - clickstream: 3000 records
+2026-12-01 20:30:52,074 - INFO - Data ingestion completed
