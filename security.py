@@ -1,4 +1,4 @@
-print("SECURITY FILE STARTED")
+
 import pandas as pd
 import hashlib
 import logging
@@ -40,28 +40,37 @@ def hash_email(email):
 # 2. Mask Credit Card Numbers
 # --------------------------------------------------
 
+
 def mask_credit_card(card):
+
+    import re
 
     if pd.isna(card):
         return None
 
     card = str(card).strip()
 
+    # Handle missing values
     if card.upper() in ["N/A", "NA", "NONE", ""]:
         return card
 
-    # Remove spaces and hyphens
-    card = card.replace(" ", "").replace("-", "")
+    # Handle TEST-CARD format
+    match = re.fullmatch(r"TEST-CARD-(\d{4})", card)
 
-    if not card.isdigit():
-        raise ValueError("Invalid credit card value")
+    if match:
+        return "TEST-CARD-****"
 
-    if len(card) <= 4:
-        return "*" * len(card)
+    # Handle numeric card values
+    clean_card = card.replace(" ", "").replace("-", "")
 
-    masked_card = "*" * (len(card) - 4) + card[-4:]
+    if clean_card.isdigit():
+        if len(clean_card) <= 4:
+            return "*" * len(clean_card)
 
-    return masked_card
+        return "*" * (len(clean_card) - 4) + clean_card[-4:]
+
+    raise ValueError("Unrecognized credit card format")
+
 
 
 # --------------------------------------------------
