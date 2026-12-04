@@ -47,3 +47,44 @@ The ingestion process uses Python logging to record successful operations and er
 3. Run `python ingestion.py`.
 
 The generated datasets are stored in the data folder.
+
+Phase 4: Data Warehouse and Visualization
+
+Data Warehouse
+
+An analytical data warehouse was implemented using SQLite to store processed data and support business intelligence and decision-making.
+
+* Loaded 1,000 cleaned sales records from compressed Parquet files.
+* Excluded sensitive customer information.
+* Created SQL queries for business analytics.
+* Integrated warehouse creation into the automated ETL pipeline.
+
+Interactive Dashboard
+
+An interactive dashboard was developed using Streamlit and Plotly to visualize business performance.
+
+The dashboard includes:
+
+* Total revenue, orders, and customers.
+* Daily revenue trends.
+* Top-selling product categories.
+* Revenue by region.
+* Visitor conversion rate.
+* Interactive filters by region, product category, and date range.
+
+The 100% conversion rate reflects the characteristics of the synthetic dataset, in which all recorded visitors have purchase records.
+
+Project Files
+
+File	Description
+warehouse.py	Creates the analytical data warehouse
+warehouse.db	Generated SQLite data warehouse
+queries.sql	Business analytics SQL queries
+dashboard.py	Interactive analytics dashboard
+
+How to Run the Dashboard
+
+After installing the required libraries and preparing the source data, run:
+
+python pipeline.py
+python -m streamlit run dashboard.py
