@@ -5,7 +5,7 @@ from pathlib import Path
 from transformation import transform_data
 from security import secure_data
 from storage import save_data
-
+from warehouse import create_warehouse
 
 # --------------------------------------------------
 # Configuration
@@ -51,7 +51,12 @@ def run_pipeline():
         output_file = save_data(secured_data)
 
         logging.info("Storage completed")
+        # Step 4: Data Warehouse
+        print("\nStep 4: Data Warehouse")
 
+        create_warehouse()
+
+        logging.info("Warehouse completed")
         print("\nETL Pipeline Completed Successfully!")
         print(f"Output file: {output_file}")
 
